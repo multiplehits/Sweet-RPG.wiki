@@ -18,11 +18,11 @@ Aqui você pode conferir nosso mapa e seu atual progresso, iremos adicionar lege
 (O mapa funcionará em tempo real após o lançamento do servidor)
 
 Legenda:
+xx
 
-!https://i.imgur.com/4RJ5Ufd.png! : Spawn Point
+"Clique aqui para ver o mapa.":https://i.imgur.com/y0HniUL.png
 
 
-!https://i.imgur.com/y0HniUL.png!
 
 
 
