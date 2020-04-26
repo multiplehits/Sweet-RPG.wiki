@@ -15,6 +15,7 @@ bq. Apesar da introdução, essa wiki tem como propósito principal armazenar in
 !https://i.imgur.com/tKHXeRy.png!
 
 Aqui você pode conferir nosso mapa e seu atual progresso, iremos adicionar legendas e outras informações no mapa.
+(O mapa funcionará em tempo real após o lançamento do servidor)
 
 Legenda:
 
