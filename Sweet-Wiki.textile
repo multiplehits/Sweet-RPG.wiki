@@ -2,7 +2,9 @@
 
 Olá! Você está na wiki do futuro MMORPG "Sweet RPG", um RPG criado em volta de um servidor do jogo Minecraft, usando o jogo como principal plataforma para desenvolver nosso RPG 😎 
 
-Devido a flexibilidade encontrada do Minecraft, temos liberdade para criar e editar milhares de coisas, criando um RPG com nossa cara! Além disso acreditamos que as mecânicas do jogo podem somar positivamente com nosso projeto.
+ Devido a flexibilidade encontrada no Minecraft, temos liberdade para criar e editar milhares de coisas, criando um RPG com nossa cara, acreditamos que as mecânicas presentes no jogo podem somar positivamente com nosso projeto.
+
+Além disso nossa equipe já possuí experiência com criações de servidor no Minecraft.
 
 ***
 
