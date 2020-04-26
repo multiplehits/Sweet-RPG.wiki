@@ -1,1 +1,10 @@
 !https://i.imgur.com/IkCzeDZ.png!
+
+Olá!
+
+Por meio do github irei postar novas atualizações sobre o servidor MMORPG que estamos desenvolvendo,
+Vale lembrar que essa plataforma será usada temporariamente, a partir do lançamento do servidor também iremos mudar
+de plataforma visando a melhora da acessibilidade a informações gerais sobre o RPG
+
+Portanto se você está afim de saber mais sobre o projeto veio ao lugar correto!
+Permita-me apresentar passo-a-passo o nosso querido Sweet
