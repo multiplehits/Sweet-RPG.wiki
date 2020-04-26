@@ -12,6 +12,12 @@ bq. Apesar da introdução, essa wiki tem como propósito principal armazenar in
  Porém, sinta-se a vontade para observar de perto a criação do projeto.
 
 
+Caso tenha interesse em ajudar com ideias ou críticas acesse nosso discord:
+
+"Clique aqui para acessar o discord!":https://discord.gg/UtWHZpX
+
+
+
 !https://i.imgur.com/tKHXeRy.png!
 
 Aqui você pode conferir nosso mapa e seu atual progresso, iremos adicionar legendas e outras informações no mapa.
