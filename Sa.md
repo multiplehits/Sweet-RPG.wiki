@@ -1,1 +1,0 @@
-![](https://prnt.sc/s63nx0)
