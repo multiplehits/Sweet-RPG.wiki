@@ -1,1 +1,1 @@
-Welcome to the Sweet-RPG wiki!
+Bem-vindo a wiki do Sweet RPG.
