@@ -18,9 +18,9 @@ bq. Apesar da introdução, essa wiki tem como propósito principal armazenar in
 
 No momento contamos com 3 integrantes e suas determinadas funções:
 
-hits - Desenvolvedor Geral / Programador 
-
-naoji - Desenvolvedor Geral / Construtor "Chefe"
+hits - Desenvolvedor, fundador, programador e construtor.
+naoji - Desenvolvedor, fundador e construtor chefe.
+Nanaiu - Construtora
 
 
 
