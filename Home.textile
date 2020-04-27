@@ -66,7 +66,7 @@ Monstros tem locais próprios, condições para nascerem e habilidades próprias
 !https://i.imgur.com/zCexoDK.png!        !https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/b35cb54f-d92a-45e3-a124-06abaf9ef45f/dbbjg7u-2fc0380c-bfd4-4df9-a44e-e5f2cb4620e6.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2IzNWNiNTRmLWQ5MmEtNDVlMy1hMTI0LTA2YWJhZjllZjQ1ZlwvZGJiamc3dS0yZmMwMzgwYy1iZmQ0LTRkZjktYTQ0ZS1lNWYyY2I0NjIwZTYuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.w8bYKcNME778v2pAERJlrT1g_eSdYWyloiWeBjY_zcQ!
 
  
-
+Estamos criando um sistema exclusivo de Pets, animais e monstros customizados para lhe acompanhar na sua jornada 🧁 
 
 
 !https://i.imgur.com/HoCIRSu.png!            !https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cf2836cb-5893-4a6c-b156-5a89d94fc721/dcalt93-142d18de-9790-4b9c-9742-8c29e407cf34.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2NmMjgzNmNiLTU4OTMtNGE2Yy1iMTU2LTVhODlkOTRmYzcyMVwvZGNhbHQ5My0xNDJkMThkZS05NzkwLTRiOWMtOTc0Mi04YzI5ZTQwN2NmMzQuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._oh2xoQyHSFsfb7ELc4jWI6p2EbykEo7mvxpnH-H5TU!
