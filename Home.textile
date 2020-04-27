@@ -35,7 +35,15 @@ Ao entrar no mundo, você pode escolher uma classe que lhe concede itens e habil
 
 No momento o jogador pode escolher entre 9 classes sendo elas:
 
-!https://i.imgur.com/9FKqNRc.png!
+Arqueiro;
+Guerreiro;
+Bardo;
+Mago;
+Viking;
+Necromante;
+Ninja;
+Paladino.
+
 
 
 
