@@ -33,14 +33,11 @@ Aqui você pode conferir nosso mapa e seu atual progresso, iremos adicionar lege
 
 Ao entrar no mundo, você pode escolher uma classe que lhe concede itens e habilidades especiais, com o tempo iremos adicionar novas classes e itens.
 
-No momento o jogador pode escolher entre 8 classes sendo elas:
+No momento o jogador pode escolher entre 4 classes sendo elas:
 
 Arqueiro;
 Guerreiro;
-Bardo;
 Mago;
-Viking;
-Necromante;
 Ninja.
 
 "Clique aqui, para saber mais sobre cada classe!":https://github.com/multiplehits/Sweet-RPG/wiki/Classes
