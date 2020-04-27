@@ -43,7 +43,7 @@ Viking;
 Necromante;
 Ninja.
 
-
+"Clique aqui, para saber mais sobre cada classe!":https://github.com/multiplehits/Sweet-RPG/wiki/Classes
 
 
 
