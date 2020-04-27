@@ -53,7 +53,13 @@ Ninja.
 
 !https://i.imgur.com/mlc4mYE.png!      !https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/4b2a35c1-916a-442d-9455-e83e3d39a075/d9nochb-d674867b-373b-4eca-835f-91b08afc6c87.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzRiMmEzNWMxLTkxNmEtNDQyZC05NDU1LWU4M2UzZDM5YTA3NVwvZDlub2NoYi1kNjc0ODY3Yi0zNzNiLTRlY2EtODM1Zi05MWIwOGFmYzZjODcuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3xVzMPHWy4er1W7YM8-eaBxokBEagcj2ekSDsXxa5YU!
 
-Monstros 
+Espalhados pelo mundo, existem os mais diversos e bisonhos monstros.
+Assim como os jogadores, monstros também possuem nível, que escalam com sua vida, dano e recompensas ao derrota-los.
+
+Monstros tem locais próprios, condições para nascerem e habilidades próprias.
+
+"Veja a lista de monstros e outras informações sobre eles, clicando aqui!":https://github.com/multiplehits/Sweet-RPG/wiki/Monstros
+
 
 
 
