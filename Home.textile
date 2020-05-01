@@ -16,6 +16,21 @@ Caso tenha interesse em ajudar com ideias ou críticas acesse nosso discord:
 
 "Clique aqui para acessar o discord!":https://discord.gg/UtWHZpX
 
+!https://i.imgur.com/JamKw6O.png! !https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e71adfb1-a01d-4278-ae08-89fed6af2b33/d7orr9i-d6133b02-cf2e-44be-958d-0ec8a500fbb0.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvZTcxYWRmYjEtYTAxZC00Mjc4LWFlMDgtODlmZWQ2YWYyYjMzXC9kN29ycjlpLWQ2MTMzYjAyLWNmMmUtNDRiZS05NThkLTBlYzhhNTAwZmJiMC5naWYifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.858IJ-Q0eDNmqT7dqsrTTl5hcIEqf_Gh4vAObnbQuoo!
+
+Apesar de usarmos o Minecraft para desenvolver nosso projeto, não queremos excluir jogadores de fora, portanto estamos priorizando acima de tudo a acessibilidade ao nosso RPG, evitando mensagens em inglês, termos presentes apenas no Minecraft ou comandos complicados e chatos!
+
+Além de diversos ajustes, criamos um sistema de menu único, portanto o jogador só precisa executar 1 comando para ter acesso a literalmente TUDO.
+
+Ao digitar /menu, ou clicar no botão de menu ao lado da tela o seguinte menu sera aberto:
+
+!https://i.imgur.com/tlj0HvK.png!
+
+Nesse menu apenas com clicks o jogador vai ter acesso a tudo.
+
+Portanto se você nunca jogou Minecraft ou não gosta do jogo, não se preocupe, apesar de usar ele como plataforma, nossa ideia é criar nosso próprio RPG da forma mais acessível e divertido possível! 
+
+
 
 
 !https://i.imgur.com/tKHXeRy.png! !https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/8ca954e1-7d8b-4d65-b885-ac09a720db32/d5s9mpt-7a1013e8-1182-4f4c-aebb-f831ffed7158.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzhjYTk1NGUxLTdkOGItNGQ2NS1iODg1LWFjMDlhNzIwZGIzMlwvZDVzOW1wdC03YTEwMTNlOC0xMTgyLTRmNGMtYWViYi1mODMxZmZlZDcxNTguZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.cc4bZHuN1bDJgzYwq2iRytpggbc96PH9MkiHc5mZYmg!
@@ -23,7 +38,7 @@ Caso tenha interesse em ajudar com ideias ou críticas acesse nosso discord:
 Aqui você pode conferir nosso mapa e seu atual progresso, iremos adicionar legendas e outras informações no mapa.
 (O mapa funcionará em tempo real após o lançamento do servidor)
 
-"Clique aqui para ver o mapa.":https://i.imgur.com/KZp2LqN.png
+Clique aqui para ver o mapa. (Indisponivel no momento)
 
 
 
