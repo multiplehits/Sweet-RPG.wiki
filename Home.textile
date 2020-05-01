@@ -81,6 +81,19 @@ Assim como o processo de criação de monstros, a criação de itens não tem li
 
 !https://i.imgur.com/LlXaiTn.png! !https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/90a9b7fe-bf9f-4057-b242-fc73fdd68f88/d8kxze8-2ec11553-2c85-44b2-be6e-52e3e2c439a9.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvOTBhOWI3ZmUtYmY5Zi00MDU3LWIyNDItZmM3M2ZkZDY4Zjg4XC9kOGt4emU4LTJlYzExNTUzLTJjODUtNDRiMi1iZTZlLTUyZTNlMmM0MzlhOS5wbmcifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.d2gChUEf1Z7Mhqyjgbyd9OS9uZZm6vL4vhFBc7fAbZ8!
 
+Como qualquer outro RPG, não poderiamos deixar de fora o sistema de Guildas, porém, além de reforços em lutas em equipe e companheiros para enfrentar algum tipo de BOSS, estamos criando e planejando uma guerra elaborada entre as guildas
+as guerras funcionaram da seguinte maneira:
+
+Uma vez por semana (provavelmente nos finais de semana), criaremos um evento exclusivo para guildas
+a "Guerra de Guildas", as guildas terão de pagar uma quantia em moedas do Sweet para participar, o vencedor, leva o dinheiro de todas as guildas e seus preciosos itens!
+
+ A guerra ira acontecer em um mundo aberto, permitindo que as guildas construam bases, proteções, armadilhas ou seja lá o que você vai inventar (hehe).
+ Cada guilda terá um local inicial no mapa, que até o começo da guerra ficara fechado, durante esse tempo você e seus companheiros terão tempo para construir e planejar sua estratégia (algo em torno de 30 minutos) portanto, você não deve apenas levar armas, deve levar blocos e ferramentas para te auxiliar a combater seus inimigos. 
+ Após o início da Guerra, seu local inicial será conectado com o restante do mapa e das guildas, e ai a porradaria começa, você deve lutar com a tática que desejar, porém, para vencer a guerra, sua guilda deve eliminar todas as outras, a guilda que restar, vence o confronto, levando o prêmio.
+ O mapa será enorme, portanto prepara-se, pois vai ser uma guerra longa, para evitar que o evento dure tempo demais, após certo tempo iremos adicionar a morte súbita, o mapa ira diminuir, forçando as guildas a lutarem.
+
+ Em breve + informações sobre a Guerra!
+
 
 !https://i.imgur.com/If79LmR.png! !https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cf2836cb-5893-4a6c-b156-5a89d94fc721/dcpq67b-6372a32c-dabb-4e09-871a-22c58620b124.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvY2YyODM2Y2ItNTg5My00YTZjLWIxNTYtNWE4OWQ5NGZjNzIxXC9kY3BxNjdiLTYzNzJhMzJjLWRhYmItNGUwOS04NzFhLTIyYzU4NjIwYjEyNC5naWYifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.48OFiBFQm4NbB4vi4ej3kkmilrCGRmb3Vw4GXO4rkcE!
 
