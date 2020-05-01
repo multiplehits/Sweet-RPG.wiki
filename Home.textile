@@ -87,3 +87,15 @@ Assim como o processo de criação de monstros, a criação de itens não tem li
 
 
 !https://i.imgur.com/VcYwQvk.png! !https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/ee34f51d-eb2c-4fd0-8047-260ae0417996/dden42s-b3654513-6eb4-43c4-aee7-1d4278be0b66.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvZWUzNGY1MWQtZWIyYy00ZmQwLTgwNDctMjYwYWUwNDE3OTk2XC9kZGVuNDJzLWIzNjU0NTEzLTZlYjQtNDNjNC1hZWU3LTFkNDI3OGJlMGI2Ni5naWYifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.8IFoKgYjIDZaj2OJgeMQKTnQ9hh6PfYOF7284eTrwyQ!
+
+Assim como itens especiais, classes também terão acesso a diversas habilidade/skills ativas, para todo tipo de jogador..
+Cure seus aliados com suas magias, aprisione seus inimigos em uma bolha mágica ou se preferir, queime eles até a morte 👍 
+
+Atualmente contamos com 70 habilidades diferentes, que serão distribuídas entre nossas classes.
+
+Caso queira ver como elas funcionarão, gravamos 1 pequeno vídeo mostrando algumas
+"Basta clicar aqui.":https://www.youtube.com/watch?v=x2hbRp331qM
+
+As habilidades serão distribuídas em "pedras" sendo assim, você escolherá que pedras quer usar, distribuindo elas por seu inventario, criando combos como você bem entender!
+
+Em breve irei divulgar todas habilidades!
